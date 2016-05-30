@@ -1,6 +1,6 @@
-# Tools Used
+## Tools Used
 
-## Software
+### Software
 
 MATLAB Platform was used for all the processing purposes with .xls and .csv files to store the data-sets. A range of utilities were used for implementation of each section. 
 > * Image Processing Toolbox was used along with Kinect Toolbox for obtaining and filtering the datasets. 
@@ -9,7 +9,7 @@ MATLAB Platform was used for all the processing purposes with .xls and .csv file
 > * Optimizations were time and memory consuming and required the use of Parallel Computing Toolbox along with GPU based computations. parfor and spmd functions were used extensively to make full use of multiple cores. 
 >*  MATLAB GUI Features and Application Packaging
 
-## Hardware
+### Hardware
 
 >*  Microsoft Kinect ( Xbox 360 model)
 >*  Quad Core CPU for Parallel Processing
