@@ -1,7 +1,7 @@
-# GUI Demo Application ( Front End)
+## GUI Demo Application ( Front End)
 
 
-## Screenshots
+### Screenshots
 ![](http://i.imgur.com/nzG2W1b.png?1)
 
 1. **Record Data**: This button initializes the Kinect Trigger Mechanism and Records 200 frames over 6 seconds. Three frames are extracted from this.
