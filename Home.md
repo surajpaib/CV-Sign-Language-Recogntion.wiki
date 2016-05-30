@@ -13,6 +13,12 @@ Our Project based on Machine Learning, explores artificial neural networks and t
 > Repository Folder contains all the .xls data points and coordinates collected ( Data Acquisition phase)
 
 
+## Methodology
+
+![](http://i.imgur.com/xdCPA0r.png?1)
+
+
+
 
 
 
